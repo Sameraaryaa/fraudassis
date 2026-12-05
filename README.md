@@ -1,4 +1,20 @@
-# Fraud Shield
+# Fraud Shield | Catch the hook before sharing a banking code
+
+[Play the delivery mission](https://fraudassis.onrender.com/#delivery) · [Compare a routine reminder](https://fraudassis.onrender.com/#reminder) · [Research notebook](https://fraudassis.onrender.com/research)
+
+## The problem we chose
+The PromptWars brief distinguishes the approach from the hook. We focus on the hook. Someone expecting a delivery has good reason to listen. When the caller makes delivery conditional on disclosing a banking code, the recipient needs a specific reason to pause while there is still time to protect the code.
+
+## See the decision in two turns
+Send the delivery mission's first line. Read the stated purpose. Send the second line and compare the requested action, concern and next step. The original delivery should remain visible even as the assessment changes. Run the library reminder as a comparison where the second turn stays routine. Try your own wording with fictional details. The browser does not automatically hear calls on a personal handset.
+
+## Trace the implementation
+- [Browser workspace](public/showcase.html) collects explicit turns, sends bounded history, invalidates stale results and renders the printable brief.
+- [Node service](server.js) asks Gemini to distinguish purpose, request, reason and next action. A separate address checker can withhold a continuation. Neither establishes identity.
+- [Local contracts](test.mjs) run using npm test on Node 22 without credentials. They cover blocked destinations, single-use continuation, malformed input, empty conversations and public routes. [CI runs](https://github.com/Sameraaryaa/fraudassis/actions).
+- [Live evaluation](evaluate.mjs) runs using node evaluate.mjs. It exercises the deployed model, including protective advice versus a direct secret request and retention of the delivery purpose. It uses fictional inputs and consumes API quota. These examples cannot measure accuracy or prevented losses.
+
+## Workspace
 [Screening workspace](https://fraudassis.onrender.com/)
 
 Choose Message, Call notes or Link. Remove confidential information, enter the situation and select Review. Print the resulting report or clear it. Editing the input invalidates the report. No score or verdict appears before analysis.
@@ -22,3 +38,4 @@ On 5 December 2026 the six authored API cases passed against Render. In Chrome a
 - [Alice in Warningland (PDF)](https://www.usenix.org/system/files/conference/usenixsecurity13/sec13-paper_akhawe.pdf)
 - [Phishpedia (PDF)](https://www.usenix.org/system/files/sec21-lin.pdf)
 - [Towards Understanding Sycophancy in Language Models (PDF)](https://arxiv.org/pdf/2310.13548)
+

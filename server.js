@@ -22,7 +22,7 @@ async function refresh(){
  if(res.ok)applyFeed(await res.text(),Date.now());
  } catch {}
 }
-refresh();setInterval(refresh,6*3600000).unref();
+if(process.env.NODE_ENV!=='test'){refresh();setInterval(refresh,6*3600000).unref();}
 function inspect(raw){
  let u;try{u=new URL(raw)}catch{throw Error('Enter a complete https:// address.')}
  if(!['https:','http:'].includes(u.protocol))throw Error('Only web addresses can be checked.');
@@ -85,4 +85,6 @@ const server=http.createServer(async(req,res)=>{
  const v=await evaluate(b);if(v.company)v.context=await lookup(String(v.company).slice(0,100));return json(200,v);
  }catch(e){return json(400,{error:e.message?.slice(0,150)||'Check failed.'});}
 });
-server.listen(Number(process.env.PORT||4317),'0.0.0.0',()=>console.log('Fraud Shield ready'));
+export {server};
+if(process.env.NODE_ENV!=='test')server.listen(Number(process.env.PORT||4317),'0.0.0.0',()=>console.log('Fraud Shield ready'));
+
