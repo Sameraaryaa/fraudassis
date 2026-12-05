@@ -60,7 +60,7 @@ async function lookup(name){
 const limits=new Map();setInterval(()=>{limits.clear();for(const [k,v]of tickets)if(v.until<Date.now())tickets.delete(k)},60000).unref();
 let cooldown=0;
 assets['/phone-test']='phone.html';
-assets['/']='showcase.html';assets['/sculpture.js']='sculpture.js';assets['/research']='research.html';
+assets['/']='showcase.html';assets['/sculpture.js']='sculpture.js';assets['/directory']='directory.html';assets['/research']='research.html';
 assets['/assistant']='index.html';
 const server=http.createServer(async(req,res)=>{
  const route=new URL(req.url,'http://localhost').pathname;
