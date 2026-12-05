@@ -14,3 +14,11 @@ The optional Python 3 mail_reports.py --watch worker needs Sarvam configuration,
 
 
 [Research and evaluation notebook](https://fraudassis.onrender.com/research). Select Challenge Arya for fictional multi-turn screening. Run node evaluate.mjs for live smoke checks.
+
+## Observed release checks
+On 5 December 2026 the six authored API cases passed against Render. In Chrome at 390 × 844 with reduced motion requested, the deployed challenge changed from Informational for a parcel delivery to High concern for a banking code request. Four chat messages rendered, PDF generation returned bytes, the document width stayed at 390 pixels, and the notebook opened. These are functional checks. No accuracy estimate or human usability study is available.
+
+## Full papers hosted by their publishers
+- [Alice in Warningland (PDF)](https://www.usenix.org/system/files/conference/usenixsecurity13/sec13-paper_akhawe.pdf)
+- [Phishpedia (PDF)](https://www.usenix.org/system/files/sec21-lin.pdf)
+- [Towards Understanding Sycophancy in Language Models (PDF)](https://arxiv.org/pdf/2310.13548)
