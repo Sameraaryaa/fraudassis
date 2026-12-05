@@ -9,7 +9,7 @@ Node sends text to Gemini for a qualitative assessment, explanation and next ste
 Use Node 22.16. Create a private .env containing GEMINI_API_KEY and run npm start. Visit http://localhost:4317. For Render, import this repository as a Blueprint using render.yaml and enter GEMINI_API_KEY in the service settings. Check message and link review on the resulting URL. Keep paid calling disabled for public judging. Add spending limits before sharing publicly.
 
 ## Separate owner integrations
-Sarvam outbound testing requires TEST_TOKEN, TEST_DEST, SAMVAAD_API_KEY, SARVAM_ORG, SARVAM_WORKSPACE, SARVAM_AGENT, SARVAM_CONNECTION and SARVAM_NUMBER. Check the configured agent version (5) before enabling paid calls. No public inbound number is assigned. The APK cannot converse over personal WhatsApp or SIM calls.
+Sarvam outbound testing requires TEST_TOKEN, TEST_DEST, SAMVAAD_API_KEY, SARVAM_ORG, SARVAM_WORKSPACE, SARVAM_AGENT, SARVAM_CONNECTION and SARVAM_NUMBER. Check the configured agent version (5) before enabling paid calls. The separate public inbound Sarvam deployment (version 9) lists +91 80 6426 5537. Assignment verified through provider configuration. The APK cannot converse over personal WhatsApp or SIM calls.
 The optional Python 3 mail_reports.py --watch worker needs Sarvam configuration, MAIL_PASSWORD in .env and MAIL_FROM and MAIL_TO in the process environment. It polls ended records, writes private files in data/mail and uses separate English keyword rules for email guidance. Run privately with persistent storage. The public Blueprint does not start this worker.
 
 
