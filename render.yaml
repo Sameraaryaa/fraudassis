@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: fraud-shield-pwa
+    runtime: node
+    plan: free
+    buildCommand: npm install --omit=dev
+    startCommand: npm start
+    envVars:
+      - key: NODE_VERSION
+        value: 22.16.0
+      - key: GEMINI_API_KEY
+        sync: false
